@@ -1,5 +1,7 @@
 {
-    "minMuleVersion": "4.3.0",
-    "javaSpecificationVersions": ["1.8"],
-	"apiId": "20563406"
+  "minMuleVersion": "4.9.3",
+  "javaSpecificationVersions": [
+    "17"
+  ],
+  "apiId": "20563406"
 }
